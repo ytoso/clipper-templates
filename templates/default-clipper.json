@@ -30,16 +30,6 @@
 			"type": "date"
 		},
 		{
-			"name": "type",
-			"value": "",
-			"type": "multitext"
-		},
-		{
-			"name": "description",
-			"value": "",
-			"type": "text"
-		},
-		{
 			"name": "tags",
 			"value": "clippings",
 			"type": "multitext"
